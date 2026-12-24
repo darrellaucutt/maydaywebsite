@@ -4,12 +4,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MayDay Development — Mobile Apps</title>
+  <title>MayDay Development — Mobile Engineering & Architecture</title>
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 4rem auto; padding: 0 1.25rem; line-height: 1.6; color: #16181d; }
     header, footer { border-color: #e2e6ec; }
     header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid; padding-bottom: 1rem; margin-bottom: 2.5rem; }
     nav a { margin-left: 1rem; color: #1f4e79; text-decoration: none; }
+    h1 { font-size: 2rem; line-height: 1.2; margin-bottom: 1rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin: 2rem 0; }
+    .card { border: 1px solid #e2e6ec; border-radius: 8px; padding: 1rem; }
+    .card h2 { font-size: 1rem; margin: 0 0 0.4rem; }
+    .card p { margin: 0; font-size: 0.95rem; color: #3d4450; }
+    .cta { margin-top: 2rem; padding: 1.25rem; background: #f6f8fa; border-radius: 8px; }
+    .cta a { color: #1f4e79; font-weight: 600; }
     footer { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid; font-size: 0.9rem; color: #555; }
   </style>
 </head>
@@ -22,8 +29,29 @@
     </nav>
   </header>
   <main>
-    <h1>Practical mobile utilities</h1>
-    <p>MayDay Development builds focused Android and mobile software designed for everyday reliability.</p>
+    <h1>Mobile development, architecture, and production support</h1>
+    <p>MayDay Development brings over two decades of mobile development, architecture, and production support. We offer services through every phase of the mobile development process—from helping flesh out the initial idea to development, testing, deployment, and production support.</p>
+    <p>We specialize in native Android development and also offer cross-platform development for Android and iOS through Flutter or React Native.</p>
+
+    <div class="cards">
+      <section class="card">
+        <h2>Discovery &amp; Architecture</h2>
+        <p>Shape initial concepts into maintainable client-server and release architectures.</p>
+      </section>
+      <section class="card">
+        <h2>Native &amp; Cross-Platform</h2>
+        <p>Native Android engineering alongside Flutter and React Native delivery for Android and iOS.</p>
+      </section>
+      <section class="card">
+        <h2>Release &amp; Support</h2>
+        <p>Testing, store deployment, observability, and ongoing production care.</p>
+      </section>
+    </div>
+
+    <div class="cta">
+      <strong>Start a conversation</strong>
+      <p style="margin: 0.4rem 0 0;">If you are interested, please contact <a href="mailto:sales@aucutt.net">sales@aucutt.net</a>.</p>
+    </div>
   </main>
   <footer>
     MayDay Development. Contact: support@aucutt.net
