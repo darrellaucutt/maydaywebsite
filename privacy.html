@@ -1,22 +1,168 @@
-<!-- privacy.html -->
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — MayDay Development</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231e3a8a'/%3E%3Cstop offset='100%25' stop-color='%232563eb'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M8 23V9h3.4L16 16.6 20.6 9H24v14h-3.1v-8.3L17 21h-2l-3.9-6.3V23H8z' fill='%23fff'/%3E%3C/svg%3E">
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 4rem auto; padding: 0 1.25rem; line-height: 1.6; color: #16181d; }
-    a { color: #1f4e79; }
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.1rem 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      display: block;
+      flex-shrink: 0;
+    }
+    nav a {
+      margin-left: 1.25rem;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    nav a:hover, nav a.active { color: var(--accent); }
+    .hero {
+      padding: 3rem 0 2.25rem;
+      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+      background-size: 20px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin: 0 0 0.75rem;
+    }
+    .lead {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 64ch;
+      margin: 0;
+    }
+    .section { padding: 2.5rem 0 3rem; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 1.75rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .panel h2 {
+      font-size: 1.1rem;
+      margin: 1.6rem 0 0.5rem;
+      letter-spacing: -0.01em;
+    }
+    .panel h2:first-child { margin-top: 0; }
+    .panel p {
+      margin: 0 0 0.85rem;
+      color: var(--muted);
+      font-size: 0.97rem;
+    }
+    .panel a { color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 0 2.5rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    footer a { color: var(--muted); }
   </style>
 </head>
 <body>
-  <p><a href="/">← Back to MayDay Development</a></p>
-  <h1>Privacy Policy</h1>
-  <p>Effective date: December 24, 2026. Operated by MayDay Development.</p>
-  <h2>Data Collection</h2>
-  <p>Our static website and utility apps do not require accounts or sell personal data. Any public or non-personal requests are processed only to deliver requested functionality; update this section before shipping any SDK that collects analytics, identifiers, or diagnostics.</p>
-  <h2>Contact</h2>
-  <p>Privacy inquiries: <a href="mailto:support@aucutt.net">support@aucutt.net</a>.</p>
-</body>
-</html>
+  <div class="topbar">
+    <div class="wrap">
+      <header>
+        <a class="brand" href="/">
+          <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true">
+            <defs>
+              <linearGradient id="md-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1e3a8a"/>
+                <stop offset="100%" stop-color="#2563eb"/>
+              </linearGradient>
+            </defs>
+            <rect width="32" height="32" rx="8" fill="url(#md-grad)"/>
+            <path d="M8 23V9h3.4L16 16.6 20.6 9H24v14h-3.1v-8.3L17 21h-2l-3.9-6.3V23H8z" fill="#ffffff"/>
+          </svg>
+          <span>MayDay Development</span>
+        </a>
+        <nav>
+          <a class="active" href="/privacy.html">Privacy</a>
+          <a href="/support.html">Support</a>
+        </nav>
+      </header>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Effective December 24, 2026</span>
+      <h1>Privacy Policy</h1>
+      <p class="lead">How MayDay Development handles information across our website and mobile applications.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="wrap">
+      <article class="panel">
+        <h2>Overview</h2>
+        <p>This Privacy Policy applies to aucutt.net and mobile applications operated by MayDay Development.</p>
+
+        <h2>Data Collection &amp; Use</h2>
+        <p>Our static website and utility apps do not require user accounts and do not sell personal data. Any public or non-personal requests made by an application are processed solely to deliver requested functionality.</p>
+        <p>If an app later introduces analytics, crash reporting, advertising, or account features, this policy will be updated to describe the data collected and how
